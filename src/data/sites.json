@@ -1,0 +1,206 @@
+[
+    {
+        "id": "1",
+        "name": "Basilique Notre-Dame de la Paix",
+        "shortDescription": "La plus grande basilique au monde, joyau architectural de Yamoussoukro",
+        "description": "La Basilique Notre-Dame de la Paix de Yamoussoukro est l'un des édifices religieux chrétiens les plus grands au monde. Construite entre 1985 et 1989, elle fut consacrée par le pape Jean-Paul II. Son architecture s'inspire de la Basilique Saint-Pierre de Rome.",
+        "category": "tourisme",
+        "coordinates": {
+            "lat": 6.8105,
+            "lng": -5.2893
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=800",
+            "https://images.unsplash.com/photo-1548013146-72479768bada?w=800"
+        ],
+        "city": "Yamoussoukro",
+        "region": "Yamoussoukro"
+    },
+    {
+        "id": "2",
+        "name": "Parc National de Taï",
+        "shortDescription": "L'une des dernières forêts primaires d'Afrique de l'Ouest",
+        "description": "Le Parc National de Taï est l'une des dernières grandes étendues de forêt primaire d'Afrique de l'Ouest. Classé au patrimoine mondial de l'UNESCO, il abrite une biodiversité exceptionnelle avec des espèces endémiques et menacées.",
+        "category": "faune",
+        "coordinates": {
+            "lat": 5.8500,
+            "lng": -7.4500
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800",
+            "https://images.unsplash.com/photo-1551435191-5d6f33c0b8c1?w=800"
+        ],
+        "city": "Taï",
+        "region": "Cavally"
+    },
+    {
+        "id": "3",
+        "name": "Grand-Bassam",
+        "shortDescription": "Ancienne capitale coloniale aux magnifiques plages",
+        "description": "Grand-Bassam est une ville historique située sur la côte atlantique. Ancienne capitale de la Côte d'Ivoire, elle est classée au patrimoine mondial de l'UNESCO pour son architecture coloniale unique. Ses plages sont parmi les plus belles du pays.",
+        "category": "plage",
+        "coordinates": {
+            "lat": 5.2000,
+            "lng": -3.7380
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800",
+            "https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?w=800"
+        ],
+        "city": "Grand-Bassam",
+        "region": "Sud-Comoé"
+    },
+    {
+        "id": "4",
+        "name": "Marché Artisanal de Cocody",
+        "shortDescription": "Centre névralgique de l'artisanat ivoirien",
+        "description": "Le Marché Artisanal de Cocody à Abidjan est un haut lieu de l'artisanat traditionnel ivoirien. On y trouve sculptures en bois, tissus traditionnels, bijoux et objets d'art confectionnés par des artisans locaux.",
+        "category": "artisanat",
+        "coordinates": {
+            "lat": 5.3600,
+            "lng": -4.0082
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1591768575818-94e3eecec1dc?w=800",
+            "https://images.unsplash.com/photo-1582033946799-f895e4593c5b?w=800"
+        ],
+        "city": "Abidjan",
+        "region": "Abidjan"
+    },
+    {
+        "id": "5",
+        "name": "Parc National de la Comoé",
+        "shortDescription": "Plus grande aire protégée d'Afrique de l'Ouest",
+        "description": "Le Parc National de la Comoé est la plus grande aire protégée d'Afrique de l'Ouest. Site du patrimoine mondial de l'UNESCO, il abrite une faune diversifiée incluant éléphants, lions, hippopotames et de nombreuses espèces d'oiseaux.",
+        "category": "faune",
+        "coordinates": {
+            "lat": 9.1667,
+            "lng": -3.7000
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=800",
+            "https://images.unsplash.com/photo-1549366021-9f761d450615?w=800"
+        ],
+        "city": "Kakpin",
+        "region": "Bounkani"
+    },
+    {
+        "id": "6",
+        "name": "Jardin Botanique de Bingerville",
+        "shortDescription": "Collection exceptionnelle de plantes tropicales",
+        "description": "Le Jardin Botanique de Bingerville présente une collection impressionnante de la flore ivoirienne et tropicale. Créé en 1904, c'est un lieu de conservation, de recherche et d'éducation environnementale.",
+        "category": "flore",
+        "coordinates": {
+            "lat": 5.3553,
+            "lng": -3.8968
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800",
+            "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=800"
+        ],
+        "city": "Bingerville",
+        "region": "Abidjan"
+    },
+    {
+        "id": "7",
+        "name": "Musée des Civilisations",
+        "shortDescription": "Patrimoine culturel et historique ivoirien",
+        "description": "Le Musée des Civilisations de Côte d'Ivoire à Abidjan est dédié à la préservation et à la valorisation du patrimoine culturel du pays. Il expose des œuvres d'art, des objets traditionnels et retrace l'histoire des différentes ethnies.",
+        "category": "culture",
+        "coordinates": {
+            "lat": 5.3200,
+            "lng": -4.0700
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?w=800",
+            "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800"
+        ],
+        "city": "Abidjan",
+        "region": "Abidjan"
+    },
+    {
+        "id": "8",
+        "name": "Plage d'Assinie",
+        "shortDescription": "Station balnéaire prisée aux eaux cristallines",
+        "description": "Assinie est une magnifique station balnéaire située à l'est d'Abidjan. Ses plages de sable fin, ses cocotiers et ses eaux turquoise en font une destination de choix pour la détente et les activités nautiques.",
+        "category": "plage",
+        "coordinates": {
+            "lat": 5.1333,
+            "lng": -3.3167
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800",
+            "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+        ],
+        "city": "Assinie",
+        "region": "Sud-Comoé"
+    },
+    {
+        "id": "9",
+        "name": "Restaurant Garba",
+        "shortDescription": "Spécialités ivoiriennes authentiques",
+        "description": "Le Restaurant Garba est célèbre pour ses plats traditionnels ivoiriens dont l'attiéké, l'alloco, le kedjenou et le bangui. Une expérience gastronomique authentique au cœur d'Abidjan.",
+        "category": "gastronomie",
+        "coordinates": {
+            "lat": 5.3172,
+            "lng": -4.0814
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1604969422617-13c542bed187?w=800",
+            "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800"
+        ],
+        "city": "Abidjan",
+        "region": "Abidjan"
+    },
+    {
+        "id": "10",
+        "name": "Mont Sangbé",
+        "shortDescription": "Massif montagneux avec une flore unique",
+        "description": "Le Parc National du Mont Sangbé abrite le Mont Sangbé, point culminant de la région. La zone est caractérisée par une végétation de montagne unique et une faune exceptionnelle.",
+        "category": "flore",
+        "coordinates": {
+            "lat": 7.2000,
+            "lng": -7.3000
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+            "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=800"
+        ],
+        "city": "Man",
+        "region": "Tonkpi"
+    },
+    {
+        "id": "11",
+        "name": "Maison des Artisans de Man",
+        "shortDescription": "Tissage traditionnel et masques sacrés",
+        "description": "La Maison des Artisans de Man est réputée pour ses tisserands qui perpétuent l'art ancestral du tissage et pour ses sculpteurs de masques traditionnels Dan et Wobé.",
+        "category": "artisanat",
+        "coordinates": {
+            "lat": 7.4125,
+            "lng": -7.5539
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=800",
+            "https://images.unsplash.com/photo-1567696153798-96a19ecdfbc7?w=800"
+        ],
+        "city": "Man",
+        "region": "Tonkpi"
+    },
+    {
+        "id": "12",
+        "name": "Festival des Masques de Man",
+        "shortDescription": "Célébration annuelle des traditions ancestrales",
+        "description": "Le Festival des Masques de Man est un événement culturel majeur qui célèbre les traditions des peuples Dan et Wobé à travers des danses masquées spectaculaires et des cérémonies traditionnelles.",
+        "category": "culture",
+        "coordinates": {
+            "lat": 7.4047,
+            "lng": -7.5544
+        },
+        "images": [
+            "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800",
+            "https://images.unsplash.com/photo-1478147427282-58a87a120781?w=800"
+        ],
+        "city": "Man",
+        "region": "Tonkpi"
+    }
+]
